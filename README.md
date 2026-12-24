@@ -1,0 +1,2 @@
+# sanatan-policy
+privacy policy 
